@@ -62,7 +62,7 @@
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@deepseek-ai/schemastery": "3.19.0",
+    "@deepseek-ai/schemastery": "3.20.1",
     "@types/node": "catalog:",
     "tsdown": "catalog:",
     "typescript": "catalog:",
